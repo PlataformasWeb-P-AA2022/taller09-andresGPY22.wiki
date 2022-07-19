@@ -28,7 +28,8 @@ El ORM SQLAlchemy es uno de los mejores ORM para aplicaciones a gran escala. Org
 Generalmente, el ORM SQLAlchemy se usa junto con el marco web Flask en la comunidad. Las grandes bases de datos traen problemas de rendimiento. Este ORM ayuda a realizar consultas CRUD (crear, leer, actualizar y eliminar) complejas en bases de datos gigantes con facilidad y eficiencia.
 ### Instalacion
 Instalar SQLAlchemy mediante consola con el siguiente comando: pip install SQLAlchemy
-
+## Documentacion
+* [Documentacion Oficial de SQLAlchemy](https://docs.sqlalchemy.org/en/14/)
 
 ## Ruby
 Es un lenguaje de programación de alto nivel, desarrollado por Yukihiro Matsumoto a mediados de los años noventa. Este sencillo lenguaje de programación orientado a objetos tiene una gran acojida por ofrecer una escritura dinámica y permitir reflexión sobre los objetos y las listas, sino también gracias a su recolector de basura automático. La sintaxis de Ruby es flexible. Por ejemplo, el uso de paréntesis suele ser opcional. Esto lo convierte en un lenguaje muy fácil de leer que, en muchas ocasiones, parece a simple vista un lenguaje de marcado. No obstante, Ruby ofrece una gran potencia y permite también la metaprogramación, una habilidad que los desarrolladores utilizan para generar sus propios métodos, manipular la jerarquía de herencia y modificar otras constantes del lenguaje de programación y así poder personalizarlas. Ruby es denominado como un lenguaje “fácil de aprender, pero difícil de dominar”.
@@ -51,16 +52,17 @@ El código fuente del marco para acampar tiene un tamaño de solo 4 KB, lo que l
 ### Desventajas
 * No es un lenguaje muy conocido.
 * Primero se tiene que aprender el lenguaje Ruby.
-##ORM
-###Sequel
+## ORM
+### Sequel
 
 * Sequel proporciona seguridad de subprocesos, agrupación de conexiones y un DSL conciso para la construcción de consultas SQL y esquemas de tabla.
 * Sequel incluye una capa completa de ORM para mapeos de tablas a objetos Ruby.
 * Sequel es compatible con funciones de base de datos avanzadas como sentencias, variables enlazadas, procedimientos almacenados, confirmación de dos fases, aislamiento de transacciones y fragmentación de bases de datos.
 * Actualmente, Sequel tiene adaptadores para ADO, Amalgalite, IBM_DB, JDBC, MySQL, Mysql2, ODBC, Oracle, PostgreSQL, SQLAnywhere, SQLite3 y TinyTDS.
+## DOCUMENTACION
+* [Documentacion Oficial Sequel](https://sequel.jeremyevans.net/)
 
-
-#Bibliografia
+# Bibliografia
 * https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/lenguajes-de-programacion-web/
 * [(https://profile.es/blog/mejores-frameworks-python/)](https://profile.es/blog/mejores-frameworks-python/) https://es.quish.tv/awesome-ruby-frameworks https://sequel.jeremyevans.net/
 
